@@ -15,11 +15,11 @@
             "id": 42283287,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:15:18Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-28T05:34:30Z",
+            "open_issues": 45,
             "owner": "preactjs",
             "repo": "preact",
-            "stars": 39023,
+            "stars": 39030,
             "topics": [
               "components",
               "dom",
@@ -48,7 +48,7 @@
             "open_issues": 15,
             "owner": "hyperapp",
             "repo": "hyperapp",
-            "stars": 19186,
+            "stars": 19185,
             "topics": [
               "framework",
               "javascript",
@@ -102,7 +102,7 @@
             "open_issues": 40,
             "owner": "vanjs-org",
             "repo": "van",
-            "stars": 4466,
+            "stars": 4465,
             "topics": [
               "data-binding",
               "dom",
@@ -259,7 +259,7 @@
             "open_issues": 30,
             "owner": "developit",
             "repo": "mitt",
-            "stars": 11903,
+            "stars": 11904,
             "topics": [
               "event",
               "event-bus",
@@ -342,7 +342,7 @@
             "open_issues": 2,
             "owner": "pmndrs",
             "repo": "zustand",
-            "stars": 59031,
+            "stars": 59054,
             "topics": [
               "hacktoberfest",
               "hooks",
@@ -371,7 +371,7 @@
             "open_issues": 24,
             "owner": "nanostores",
             "repo": "nanostores",
-            "stars": 7693,
+            "stars": 7701,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -802,7 +802,7 @@
             "open_issues": 3,
             "owner": "lukeed",
             "repo": "matchit",
-            "stars": 322,
+            "stars": 323,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -1069,10 +1069,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-06T08:47:24Z",
-            "open_issues": 1475,
+            "open_issues": 1477,
             "owner": "iamkun",
             "repo": "dayjs",
-            "stars": 48639,
+            "stars": 48641,
             "topics": [
               "date",
               "date-formatting",
@@ -1100,7 +1100,7 @@
             "open_issues": 1154,
             "owner": "date-fns",
             "repo": "date-fns",
-            "stars": 36661,
+            "stars": 36659,
             "topics": [
               "date",
               "date-fns",
@@ -1127,10 +1127,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-05-20T22:24:50Z",
-            "open_issues": 44,
+            "open_issues": 45,
             "owner": "vercel",
             "repo": "ms",
-            "stars": 5565,
+            "stars": 5566,
             "topics": [
               "conversion",
               "milliseconds",
@@ -1299,7 +1299,7 @@
             "open_issues": 92,
             "owner": "angus-c",
             "repo": "just",
-            "stars": 6186,
+            "stars": 6187,
             "topics": [
               "dependency-free",
               "javascript",
@@ -1415,11 +1415,11 @@
             "id": 663456281,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:28:25Z",
-            "open_issues": 219,
+            "last_commit": "2026-11-28T17:05:54Z",
+            "open_issues": 218,
             "owner": "open-circle",
             "repo": "valibot",
-            "stars": 9110,
+            "stars": 9119,
             "topics": [
               "bundle-size",
               "form-validation",
@@ -1455,7 +1455,7 @@
             "open_issues": 111,
             "owner": "ianstormtaylor",
             "repo": "superstruct",
-            "stars": 7121,
+            "stars": 7122,
             "topics": [
               "interface",
               "javascript",
@@ -1572,7 +1572,7 @@
             "open_issues": 2,
             "owner": "ai",
             "repo": "nanoid",
-            "stars": 27148,
+            "stars": 27149,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -1593,7 +1593,7 @@
             "open_issues": 3,
             "owner": "lukeed",
             "repo": "uid",
-            "stars": 664,
+            "stars": 665,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -1635,7 +1635,7 @@
             "open_issues": 2,
             "owner": "lukeed",
             "repo": "hexoid",
-            "stars": 205,
+            "stars": 206,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -1683,7 +1683,7 @@
             "open_issues": 8,
             "owner": "omgovich",
             "repo": "colord",
-            "stars": 1906,
+            "stars": 1907,
             "topics": [
               "a11y",
               "cmyk",
@@ -2026,7 +2026,7 @@
             "open_issues": 4,
             "owner": "jedp",
             "repo": "porter-stemmer",
-            "stars": 102,
+            "stars": 103,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -2205,7 +2205,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:31:46.045Z",
+    "last_updated": "2026-11-28T23:48:12.444Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤏 A collection of tiny JS libraries (under 2 kB) to put your bundle on a diet",
