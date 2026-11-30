@@ -15,11 +15,11 @@
             "id": 42283287,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T05:34:30Z",
-            "open_issues": 45,
+            "last_commit": "2026-11-29T19:28:35Z",
+            "open_issues": 47,
             "owner": "preactjs",
             "repo": "preact",
-            "stars": 39030,
+            "stars": 39032,
             "topics": [
               "components",
               "dom",
@@ -48,7 +48,7 @@
             "open_issues": 15,
             "owner": "hyperapp",
             "repo": "hyperapp",
-            "stars": 19185,
+            "stars": 19184,
             "topics": [
               "framework",
               "javascript",
@@ -102,7 +102,7 @@
             "open_issues": 40,
             "owner": "vanjs-org",
             "repo": "van",
-            "stars": 4465,
+            "stars": 4467,
             "topics": [
               "data-binding",
               "dom",
@@ -143,7 +143,7 @@
             "open_issues": 9,
             "owner": "standardagents",
             "repo": "arrow-js",
-            "stars": 3786,
+            "stars": 3787,
             "topics": [
               "declarative",
               "reactive",
@@ -342,7 +342,7 @@
             "open_issues": 2,
             "owner": "pmndrs",
             "repo": "zustand",
-            "stars": 59054,
+            "stars": 59074,
             "topics": [
               "hacktoberfest",
               "hooks",
@@ -368,10 +368,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-15T22:50:58Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "nanostores",
             "repo": "nanostores",
-            "stars": 7701,
+            "stars": 7709,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -508,7 +508,7 @@
                 "open_issues": 50,
                 "owner": "preactjs",
                 "repo": "signals",
-                "stars": 4508,
+                "stars": 4507,
                 "topics": [
                   "preact",
                   "react",
@@ -829,7 +829,7 @@
             "open_issues": 14,
             "owner": "elbywan",
             "repo": "wretch",
-            "stars": 5179,
+            "stars": 5178,
             "topics": [
               "ajax",
               "fetch",
@@ -945,10 +945,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-19T13:03:45Z",
-            "open_issues": 52,
+            "open_issues": 54,
             "owner": "lingui",
             "repo": "js-lingui",
-            "stars": 5939,
+            "stars": 5941,
             "topics": [
               "i18n",
               "internationalization",
@@ -1072,7 +1072,7 @@
             "open_issues": 1477,
             "owner": "iamkun",
             "repo": "dayjs",
-            "stars": 48641,
+            "stars": 48640,
             "topics": [
               "date",
               "date-formatting",
@@ -1097,7 +1097,7 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2026-10-26T04:11:52Z",
-            "open_issues": 1154,
+            "open_issues": 1162,
             "owner": "date-fns",
             "repo": "date-fns",
             "stars": 36659,
@@ -1130,7 +1130,7 @@
             "open_issues": 45,
             "owner": "vercel",
             "repo": "ms",
-            "stars": 5566,
+            "stars": 5568,
             "topics": [
               "conversion",
               "milliseconds",
@@ -1155,7 +1155,7 @@
             "open_issues": 12,
             "owner": "hustcc",
             "repo": "timeago.js",
-            "stars": 5367,
+            "stars": 5366,
             "topics": [
               "date-format",
               "datetime",
@@ -1325,11 +1325,11 @@
             "id": 132434056,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T15:41:33Z",
+            "last_commit": "2026-11-29T14:03:10Z",
             "open_issues": 15,
             "owner": "remeda",
             "repo": "remeda",
-            "stars": 5452,
+            "stars": 5453,
             "topics": [
               "functional",
               "programming",
@@ -1416,10 +1416,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-28T17:05:54Z",
-            "open_issues": 218,
+            "open_issues": 219,
             "owner": "open-circle",
             "repo": "valibot",
-            "stars": 9119,
+            "stars": 9123,
             "topics": [
               "bundle-size",
               "form-validation",
@@ -1572,7 +1572,7 @@
             "open_issues": 2,
             "owner": "ai",
             "repo": "nanoid",
-            "stars": 27149,
+            "stars": 27148,
             "topics": []
           },
           "first_seen": "2026-08-29T01:48:10.109Z"
@@ -2205,7 +2205,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:48:12.444Z",
+    "last_updated": "2026-11-30T00:31:55.320Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤏 A collection of tiny JS libraries (under 2 kB) to put your bundle on a diet",
